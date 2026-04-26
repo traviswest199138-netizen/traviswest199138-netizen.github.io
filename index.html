@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google 广告开户代投 - 全透明增长方案</title>
+    <style>
+        :root {
+            --primary-color: #1a73e8;
+            --text-dark: #202124;
+            --text-light: #5f6368;
+            --bg-gray: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            background: rgba(255,255,255,0.95);
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .hero {
+            padding: 80px 5%;
+            text-align: center;
+            background: linear-gradient(135deg, #f1f5f9 0%, #ffffff 100%);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: #1f2937;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        .section {
+            padding: 80px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background: var(--white);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            cursor: pointer;
+            display: block;
+            position: relative;
+        }
+
+        /* 纯CSS折叠逻辑 */
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: var(--text-light);
+            margin-top: 0;
+        }
+
+        .faq-toggle {
+            display: none;
+        }
+
+        .faq-toggle:checked ~ .faq-answer {
+            max-height: 200px;
+            margin-top: 15px;
+        }
+
+        .contact-box {
+            text-align: center;
+            background: var(--bg-gray);
+            padding: 50px;
+            border-radius: 12px;
+        }
+
+        .contact-info {
+            font-size: 1.5rem;
+            margin: 20px 0;
+            color: var(--primary-color);
+        }
+
+        footer {
+            padding: 40px 5%;
+            background: #1f2937;
+            color: #9ca3af;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Growth Flow</div>
+    <nav>
+        <a href="#features">核心优势</a>
+        <a href="#about">关于我们</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">联系我们</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>优化您的 Google 广告预算</h1>
+    <p>专注于 B2B 获客与电商出海。通过信号驱动的投放策略与全渠道 PMax 优化，让每一分广告预算都具备可见的增长潜力。</p>
+    <a href="https://work.weixin.qq.com/ca/xxxxxx" class="btn-primary">立即开启在线咨询</a>
+</section>
+
+<section class="section" id="features" style="background: var(--bg-gray);">
+    <div class="section-title">
+        <h2>我们的服务优势</h2>
+        <p>基于数据信号，重塑投放效率</p>
+    </div>
+    <div class="grid">
+        <div class="card">
+            <h3>信号领航投放</h3>
+            <p>利用第一方数据集成，精准捕捉高意向受众群体，减少对泛关键词的依赖，提升转化精准度。</p>
+        </div>
+        <div class="card">
+            <h3>PMax 全渠道优化</h3>
+            <p>深度配置效果最大化广告，自动化生成高点击率素材，覆盖搜索、视频及展示位全链路。</p>
+        </div>
+        <div class="card">
+            <h3>账户全透明操作</h3>
+            <p>拒绝“黑盒”代投。客户拥有账户最高权限，每一笔资金去向、每一次调优记录均清晰可见。</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="about-content">
+        <div class="section-title">
+            <h2>关于我们</h2>
+        </div>
+        <p>我们是一家深耕数字营销领域的增长团队。不同于传统的资源型中介，我们更倾向于从技术架构与数据追踪层面切入，为 B2B 制造企业和跨境电商提供端到端的投放支持。</p>
+        <p style="margin-top: 20px;">我们的核心逻辑是：将复杂的广告算法简化为可衡量的商业结果，通过服务端跟踪（Server-side Tracking）等技术手段，确保数据的真实性与完整性。</p>
+    </div>
+</section>
+
+<section class="section" id="faq" style="background: var(--bg-gray);">
+    <div class="section-title">
+        <h2>常见问题</h2>
+    </div>
+    <div style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-item">
+            <input type="checkbox" id="faq1" class="faq-toggle">
+            <label for="faq1" class="faq-question">你们的收费模式是怎样的？</label>
+            <div class="faq-answer">
+                我们采用透明的阶梯服务费模式，根据月度消耗金额收取一定比例的服务费，无任何隐形开户费或技术对接费。
+            </div>
+        </div>
+        <div class="faq-item">
+            <input type="checkbox" id="faq2" class="faq-toggle">
+            <label for="faq2" class="faq-question">新开账户需要多久可以上线？</label>
+            <div class="faq-answer">
+                在资质齐全的前提下，一般 1-2 个工作日即可完成开户审核，策略方案通常在 3 个工作日内沟通确认并部署。
+            </div>
+        </div>
+        <div class="faq-item">
+            <input type="checkbox" id="faq3" class="faq-toggle">
+            <label for="faq3" class="faq-question">是否提供素材制作支持？</label>
+            <div class="faq-answer">
+                我们提供基础的创意自动化建议及广告文案优化，并针对 PMax 广告提供视觉素材的构图建议。
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="contact-box">
+        <h2>联系我们</h2>
+        <p>准备好开始下个季度的增长计划了吗？</p>
+        <div class="contact-info">即时沟通：Growth_Support_Tech</div>
+        <a href="https://work.weixin.qq.com/ca/xxxxxx" class="btn-primary">点击跳转至客服窗口</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 增长架构师. 专注于全球数字广告投放方案.</p>
+</footer>
+
+</body>
+</html>
